@@ -55,7 +55,7 @@ importers:
         specifier: 3.6.2
         version: 3.6.2
       prisma:
-        specifier: ^6.13.0
+        specifier: ^6.19.3
         version: 6.19.3(typescript@5.9.3)
       tsx:
         specifier: ^4.23.0
