@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { PaymentType } from '@prisma/client';
+import { PaymentType } from '../../../generated/prisma/client';
 import { regularExps } from '../../../config';
 
 export class CreateTransactionDto {

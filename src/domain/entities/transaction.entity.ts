@@ -1,4 +1,4 @@
-import { TransactionStatus } from '@prisma/client';
+import { TransactionStatus } from '../../generated/prisma/client';
 import { CustomError } from '../errors/custom.error';
 import { PaymentMethodEntity } from './payment-method.entity';
 
